@@ -177,9 +177,10 @@ sun-overlays-dtb-$(CONFIG_ARCH_KERA) += $(KERA_BOARDS) $(NOAPQ_KERA_BOARDS) $(KE
 dtb-y += $(sun-dtb-y)
 else
 CLIFFS_BASE_DTB += cliffs.dtb cliffs7.dtb
-TUNA_BASE_DTB += tuna.dtb tuna7.dtb
+TUNA_BASE_DTB += tuna.dtb tuna7.dtb tunap.dtb
 XIAOMI_TUNA_BOARDS += \
-		onyx-sm8735-overlay.dtbo
+		onyx-sm8735-overlay.dtbo \
+		yupei-sm8735-overlay.dtbo
 
 onyx-overlays-dtb-$(CONFIG_ARCH_TUNA) += $(XIAOMI_TUNA_BOARDS) $(TUNA_BASE_DTB)
 
