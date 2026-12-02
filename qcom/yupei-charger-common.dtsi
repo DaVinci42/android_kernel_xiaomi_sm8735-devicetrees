@@ -248,6 +248,7 @@
 
 &mca_qcom_pd_protocol {
 	status = "ok";
+	mca,pd-prop-v2;
 };
 
 &mca_protocol_qc_class {
